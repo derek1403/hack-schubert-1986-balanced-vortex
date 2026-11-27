@@ -1,0 +1,10 @@
+# generated (python scripts/run_experiments.py etc. rebuild everything in a few minutes)
+output/
+# copyrighted material: keep your own copies of the papers and cropped figures out of git
+paper/
+paper_figs/
+*.pdf
+__pycache__/
+*.pyc
+# derivations site build output
+derivations/_build/

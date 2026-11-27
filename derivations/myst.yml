@@ -1,0 +1,29 @@
+version: 1
+project:
+  title: "The Balanced Vortex, Step by Step"
+  github: https://github.com/derek1403/hack-schubert-1986-balanced-vortex
+  license: MIT
+  numbering:
+    equation: false
+    heading_1: false
+  toc:
+    - file: intro.md
+    - title: Derivations
+      children:
+        - file: 01_pseudo_height.md
+        - file: 02_gradient_balance.md
+        - file: 03_potential_radius_coordinates.md
+        - file: 04_transverse_circulation.md
+        - file: 05_energetics.md
+        - file: 06_far_field_boundary.md
+        - file: 07_discretization.md
+    - title: Reference
+      children:
+        - file: heating.md
+        - file: errata.md
+        - file: equation_index.md
+site:
+  template: book-theme
+  options:
+    folders: true
+    logo_text: "HS86 · The Balanced Vortex"

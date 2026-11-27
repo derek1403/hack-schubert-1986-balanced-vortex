@@ -1,0 +1,10 @@
+name: hs86
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy>=1.24
+  - scipy>=1.10
+  - matplotlib>=3.7
+  - pillow            # only for scripts/crop_paper_figs.py
+  - poppler           # pdftoppm, only for the two PDF tools

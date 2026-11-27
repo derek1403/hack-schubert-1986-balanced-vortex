@@ -1,0 +1,23 @@
+# Marshall Islands mean sounding (Yanai, Esbensen and Chu 1973, J. Atmos. Sci. 30, Fig. 9),
+# theta derived from the digitised dry static energy s(p) via dtheta = ds/(cp*Pi), on the model's
+# pseudo-height levels. Data end at 13.6 km; above that the N^2 of Jordan (1958) is used.
+# theta_pe: the same profile after one vertical 1-2-1 pass of the half-level N^2 (used for the
+# primitive-equation runs; the unsmoothed profile is statically unstable at 10-11 km there).
+# Digitised with tools/digitize_yanai_fig9.py.
+# z_km,theta_K,theta_pe_K
+0.0,303.2360,303.2360
+1.0,306.3710,306.3710
+2.0,311.0169,310.7614
+3.0,316.1516,315.7173
+4.0,321.0599,320.7197
+5.0,326.1182,325.7682
+6.0,331.2872,330.7381
+7.0,335.7706,335.3219
+8.0,339.9700,339.3007
+9.0,343.0032,342.7042
+10.0,346.3513,345.5678
+11.0,348.0761,347.9699
+12.0,350.8869,351.2170
+13.0,356.5288,356.6651
+14.0,364.2265,367.9415
+15.0,388.2950,392.0100
